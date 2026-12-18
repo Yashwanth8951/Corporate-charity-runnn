@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-labelledby="title">
+  <title id="title">Run for Good running mark</title>
+  <circle cx="36" cy="36" r="33" fill="#101516" stroke="#d5ff3f" stroke-width="2"/>
+  <path d="M14 48c5-5 9-7 14-8m19-20c5 2 9 5 12 9" fill="none" stroke="#4be3ef" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="43" cy="17" r="5" fill="#4be3ef"/>
+  <path d="m39 25-9 12 12 6 10-10M31 36l-11-1m21-8 11-4 8 6m-14 14-10 11-11 5m21-16 10 8 6 11" fill="none" stroke="#d5ff3f" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+</svg>
